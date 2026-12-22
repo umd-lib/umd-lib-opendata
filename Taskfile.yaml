@@ -1,7 +1,7 @@
 version: '3'
 
 vars:
-  WEBHOOK_VERSION: '1.0.0'
+  WEBHOOK_VERSION: '1.0.2'
   HUGO_BUILDOPTS: '{{default "" (env "HUGO_BUILDOPTS")}}'
 
 tasks:

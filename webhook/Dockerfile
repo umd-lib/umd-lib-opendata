@@ -1,5 +1,5 @@
 
-FROM debian:trixie-20261027-slim
+FROM debian:trixie-slim
 
 RUN apt update && \
     apt install -y ca-certificates curl webhook git golang python3 rclone
